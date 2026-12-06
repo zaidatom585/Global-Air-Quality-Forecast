@@ -1,5 +1,5 @@
 # Runtime dependencies for the data collector (python -m aqcast.sync)
 requests>=2.34.2,<3
-pandas>=3.1.1,<4
+pandas>=3.1.2,<4
 pyarrow>=26.0.1,<27
-PyYAML>=6.0.3,<7
+PyYAML>=6.0.4,<7
